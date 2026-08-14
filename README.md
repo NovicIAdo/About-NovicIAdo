@@ -10,11 +10,17 @@
 
 Noviciado is a private club and association in central Madrid — a bar, a large community, and an active events culture. We're scaling from "venue + community" into an **AI + Tech Hub**: AI education, crypto/AI events, and a space where builders, students, and founders connect.
 
+## Our two entities
+
+| Entity | Website |
+|---|---|
+| 🏛️ **Noviciado Private Club** | https://noviciado.com |
+| 🤖 **Noviciado Tech Hub** | https://ai.noviciado.com |
+
 ## Links
 
 | Channel | Link |
 |---------|------|
-| 🌐 Website | https://ai.noviciado.com |
 | ✉️ Email | contact@noviciado.com |
 | 📱 Telegram | https://t.me/NovicIAdoSystems |
 | 💬 WhatsApp | +34 614 311 053 |
